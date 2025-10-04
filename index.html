@@ -21,7 +21,7 @@
                         <div class="link"><a href="#">Blogs</a></div>
                         <div class="link contact-btn"><a href="#">Contact Us</a></div>
                      </div>
-                     <i class="fa-solid fa-bars hamburg"></i>
+                     <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
                     </div>
                      <div class="dropdown">
                         <div class="links">
@@ -31,9 +31,10 @@
                             <a href="">Services</a>
                             <a href="">Blogs</a>
                             <a href="">Contact Us</a>
-                            <i class="fa-solid fa-xmark cancel"></i>
+                            <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
                         </div>
                      </div>
+                </nav>
                      <section>
                         <div class="main-container">
                             <div class="image">
@@ -55,6 +56,15 @@
                             </div>
                         </div>
                      </section>
-                </nav>
+                     <script>
+                        function hamburg(){
+                            const navbar = document.querySelector(".dropdown")
+                            navbar.style.transform = "translateY(0px)"
+                        }
+                        function cancel(){
+                            const navbar = document.querySelector(".dropdown")
+                            navbar.style.transform = "translateY(-500px)"
+                        }
+                     </script>
             </body>
-            </html>
+            </html> 
